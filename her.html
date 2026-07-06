@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+<title>Happy Birthday, Gungun Ji</title>
+
+<!-- Google Fonts: Cormorant Garamond (royal display serif) + Marcellus (letter/accent serif) + Poppins (clean body) -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Marcellus&family=Poppins:wght@300;400;500;600&family=Dancing+Script:wght@600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ============================================================
+     GLOBAL DECOR LAYER (fairy lights, floating stars/petals)
+     This canvas-free layer sits behind everything, per-section
+     stars are added inline; this one is for cross-page ambience.
+============================================================ -->
+<div class="ambient-glow" aria-hidden="true"></div>
+
+<!-- ============================================================
+     SIDE NAVIGATION DOTS
+============================================================ -->
+<nav class="royal-nav" aria-label="Section navigation">
+  <a href="#page-1" class="nav-dot active" data-label="Entrance"></a>
+  <a href="#page-2" class="nav-dot" data-label="The Queen"></a>
+  <a href="#page-3" class="nav-dot" data-label="The Letter"></a>
+  <a href="#page-4" class="nav-dot" data-label="Her Dreams"></a>
+  <a href="#page-5" class="nav-dot" data-label="July 7"></a>
+  <a href="#page-6" class="nav-dot" data-label="The Cake"></a>
+  <a href="#page-7" class="nav-dot" data-label="Little Moments"></a>
+  <a href="#page-8" class="nav-dot" data-label="Final Wish"></a>
+</nav>
+
+<!-- ============================================================
+     PAGE 1 — GRAND BIRTHDAY ENTRANCE
+============================================================ -->
+<section id="page-1" class="page entrance">
+  <div class="stars-field" aria-hidden="true"></div>
+  <div class="fairy-lights" aria-hidden="true">
+    <svg viewBox="0 0 1200 60" preserveAspectRatio="none" class="lights-svg">
+      <path d="M0,10 Q150,60 300,10 T600,10 T900,10 T1200,10" stroke="#c9a227" stroke-width="1.5" fill="none" opacity="0.5"/>
+    </svg>
+    <div class="bulb" style="--i:0"></div><div class="bulb" style="--i:1"></div>
+    <div class="bulb" style="--i:2"></div><div class="bulb" style="--i:3"></div>
+    <div class="bulb" style="--i:4"></div><div class="bulb" style="--i:5"></div>
+    <div class="bulb" style="--i:6"></div><div class="bulb" style="--i:7"></div>
+    <div class="bulb" style="--i:8"></div><div class="bulb" style="--i:9"></div>
+  </div>
+
+  <div class="balloon-cluster left" aria-hidden="true">
+    <div class="balloon b1"></div><div class="balloon b2"></div><div class="balloon b3"></div>
+  </div>
+  <div class="balloon-cluster right" aria-hidden="true">
+    <div class="balloon b4"></div><div class="balloon b5"></div>
+  </div>
+
+  <div class="entrance-content">
+    <div class="banner-strip fade-in">✦ Happy Birthday ✦</div>
+
+    <!--
+      PHOTO SLOT: HERO PORTRAIT
+      Replace the placeholder .photo-inner background-image below,
+      or swap the div for: <img src="images/hero-portrait.jpg" alt="Gungun">
+      Recommended: a strong portrait photo, softly blurred/darkened.
+    -->
+    <div class="hero-portrait-frame fade-in delay-1">
+      <div class="photo-inner placeholder" data-slot="hero-portrait">
+        <img src="images/hero-portrait.jpeg" >
+      </div>
+    </div>
+
+    <h1 class="hero-title fade-in delay-2">Happy Birthday,<br><span>Gungun Ji</span></h1>
+    <p class="hero-subtitle fade-in delay-3">
+      For <em>GUNNU JI</em> · <em>DEVI JI</em> · <em>MALKIN JI</em> · <em>SWEET&nbsp;CHEEKS</em> · <em>GOLU&nbsp;MOLU</em> · <em>BOSS</em>
+    </p>
+
+    <a href="#page-2" class="royal-button fade-in delay-4">
+      <span>Enter Your Birthday Palace</span>
+    </a>
+  </div>
+
+  <div class="scroll-hint" aria-hidden="true">↓ scroll the journey ↓</div>
+</section>
+
+<!-- ============================================================
+     PAGE 2 — THE BIRTHDAY QUEEN
+============================================================ -->
+<section id="page-2" class="page queen-page">
+  <div class="petals-field" aria-hidden="true"></div>
+
+  <h2 class="section-title reveal">The One &amp; Only<br><span>Gungun Ji</span></h2>
+  <p class="poetic-line reveal">Caring, understanding, beautiful, cute, fabulous —<br>and completely one of one.</p>
+
+  <!--
+    SCRAPBOOK FRAME LAYOUT (not a grid).
+    Each .scrap-frame is independently positioned/rotated via CSS.
+    Swap the placeholder background for a real photo:
+      style="background-image:url('images/queen-1.jpg')"
+    or replace the placeholder div with an <img>.
+  -->
+  <div class="scrapbook-cluster">
+    <figure class="scrap-frame frame-a reveal">
+      <div class="photo-inner placeholder" data-slot="queen-1"><img src="images/queen-1.jpeg" ></div>
+      <figcaption>Sweet Cheeks</figcaption>
+    </figure>
+    <figure class="scrap-frame frame-b reveal">
+      <div class="photo-inner placeholder" data-slot="queen-2"><img src="images/queen-2.jpeg" ></div>
+      <figcaption>Our Boss</figcaption>
+    </figure>
+    <figure class="scrap-frame frame-c reveal">
+      <div class="photo-inner placeholder" data-slot="queen-3"><img src="images/queen-3.jpeg" ></div>
+      <figcaption>The prettiest soul</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- ============================================================
+     PAGE 3 — A LETTER FOR GUNNU JI
+============================================================ -->
+<section id="page-3" class="page letter-page">
+  <div class="stars-field subtle" aria-hidden="true"></div>
+
+  <div class="letter-wrap reveal">
+    <div class="wax-seal" aria-hidden="true">G</div>
+
+    <!--
+      PHOTO SLOT: LETTER MEMORY PHOTO
+      A small photo tucked partially behind the letter paper.
+      Replace background-image below with a real photo.
+    -->
+    <div class="letter-photo placeholder" data-slot="letter-photo" aria-hidden="true">
+      <img src="images/queen-4.png" >
+    </div>
+
+    <div class="letter-paper">
+      <p class="letter-greeting">Happy Birthday, my sweetest GUNNU JI.</p>
+
+      <p>May every wish in your heart come true as soon as possible. May you become the successful and independent woman you dream of being. May you have your own beautiful apartment, your own peaceful little world, and the freedom to enjoy every part of it.</p>
+
+      <p>May you explore this whole world, see beautiful places, collect unforgettable memories, and always find reasons to smile. May Shiro always stay healthy, happy, and keep filling your life with his cute little presence, because I know how much you love him.</p>
+
+      <p>You are so caring, so understanding, so beautiful, so cute, and truly fabulous. There is no girl like you, and there never will be. You are the one and only masterpiece — perfect in your own beautiful way.</p>
+
+      <p>I also want to say sorry for the times I did not understand you and for the mistakes I have made. I know I have a lot to improve, but I promise I will keep trying to become a better person.</p>
+
+      <p>I hope this new year of your life gives you peace, strength, happiness, success, and every bit of magic you deserve.</p>
+
+      <p class="letter-signoff">— with all my heart💞</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     PAGE 4 — HER DREAMS DESERVE THE WORLD
+============================================================ -->
+<section id="page-4" class="page dreams-page">
+  <div class="map-texture" aria-hidden="true"></div>
+
+  <h2 class="section-title reveal">Your Dreams Deserve<br><span>The World</span></h2>
+
+  <div class="dream-cards">
+    <div class="dream-card reveal">
+      <div class="dream-icon" aria-hidden="true">
+        <!-- simple diploma/star icon, CSS-drawn -->
+        <svg viewBox="0 0 64 64"><path d="M32 4 L58 18 L32 32 L6 18 Z" fill="none" stroke="#c9a227" stroke-width="2"/><path d="M18 24 V42 Q32 52 46 42 V24" fill="none" stroke="#c9a227" stroke-width="2"/></svg>
+      </div>
+      <h3>Successful &amp; Independent</h3>
+    </div>
+
+    <div class="dream-card reveal">
+      <div class="dream-icon" aria-hidden="true">
+        <!-- apartment window icon -->
+        <svg viewBox="0 0 64 64"><rect x="12" y="10" width="40" height="44" rx="2" fill="none" stroke="#c9a227" stroke-width="2"/><line x1="32" y1="10" x2="32" y2="54" stroke="#c9a227" stroke-width="2"/><line x1="12" y1="32" x2="52" y2="32" stroke="#c9a227" stroke-width="2"/></svg>
+      </div>
+      <h3>A Peaceful Apartment of Your Own</h3>
+    </div>
+
+    <div class="dream-card reveal">
+      <div class="dream-icon" aria-hidden="true">
+        <!-- suitcase / passport icon -->
+        <svg viewBox="0 0 64 64"><rect x="10" y="20" width="44" height="32" rx="4" fill="none" stroke="#c9a227" stroke-width="2"/><path d="M24 20 V14 Q24 10 28 10 H36 Q40 10 40 14 V20" fill="none" stroke="#c9a227" stroke-width="2"/></svg>
+      </div>
+      <h3>Exploring The World</h3>
+    </div>
+
+    <div class="dream-card reveal">
+      <div class="dream-icon" aria-hidden="true">
+        <!-- cute puppy icon (Shiro) -->
+        <svg viewBox="0 0 64 64"><circle cx="32" cy="34" r="16" fill="none" stroke="#c9a227" stroke-width="2"/><path d="M18 24 Q10 16 14 8 Q22 10 22 22" fill="none" stroke="#c9a227" stroke-width="2"/><path d="M46 24 Q54 16 50 8 Q42 10 42 22" fill="none" stroke="#c9a227" stroke-width="2"/><circle cx="26" cy="32" r="1.6" fill="#c9a227"/><circle cx="38" cy="32" r="1.6" fill="#c9a227"/></svg>
+      </div>
+      <h3>A Beautiful Life With Shiro</h3>
+    </div>
+  </div>
+
+  <p class="dreams-line reveal">May every road lead you closer to the life you imagine.</p>
+</section>
+
+<!-- ============================================================
+     PAGE 5 — THE JULY 7 MOMENT
+============================================================ -->
+<section id="page-5" class="page calendar-page">
+  <div class="stars-field subtle" aria-hidden="true"></div>
+
+  <h2 class="section-title reveal">7 July —<br><span>Gungun Ji's Day</span></h2>
+
+  <div class="calendar-cluster reveal">
+    <div class="calendar-card">
+      <div class="cal-header">JULY</div>
+      <div class="cal-grid" id="julyGrid"><!-- filled by JS: calendar days, 7 highlighted --></div>
+    </div>
+
+    <!--
+      PHOTO SLOT: CALENDAR SIDE PHOTO
+      Replace placeholder with a real photo.
+    -->
+    <figure class="calendar-photo-frame">
+      <div class="photo-inner placeholder" data-slot="calendar-photo"><img src="images/queen-5.png" ></div>
+      <figcaption>A day the world got sweeter</figcaption>
+    </figure>
+  </div>
+
+  <p class="age-line reveal">Today, Gungun Ji turns <span >17</span>.</p>
+</section>
+
+<!-- ============================================================
+     PAGE 6 — CUT THE CAKE, BOSS
+============================================================ -->
+<section id="page-6" class="page cake-page">
+  <div class="stars-field subtle" aria-hidden="true"></div>
+
+  <h2 class="section-title reveal">Cut The Cake,<br><span>BOSS</span></h2>
+
+  <div class="cake-stage reveal">
+    <div class="cake" id="theCake">
+      <div class="cake-plate"></div>
+      <div class="cake-tier tier-3"></div>
+      <div class="cake-tier tier-2"></div>
+      <div class="cake-tier tier-1"></div>
+      <div class="candles" id="candleRow"><!-- 17 candles injected by JS --></div>
+      <div class="cake-cut-line" id="cutLine" aria-hidden="true"></div>
+    </div>
+  </div>
+
+  <button class="royal-button cake-btn" id="cakeBtn">
+    <span id="cakeBtnLabel">Make a Wish &amp; Cut the Cake</span>
+  </button>
+
+  <button class="mute-btn" id="muteBtn" title="Mute celebration sound" aria-label="Mute celebration sound">🔈</button>
+
+  <div class="celebration-message" id="celebrationMsg">Happy 17th Birthday, Gungun Ji! ✨</div>
+
+  <canvas id="confettiCanvas" aria-hidden="true"></canvas>
+</section>
+
+<!-- ============================================================
+     PAGE 7 — LITTLE MOMENTS, BIG MAGIC
+============================================================ -->
+<section id="page-7" class="page memory-page">
+  <h2 class="section-title reveal">Little Moments,<br><span>Big Magic</span></h2>
+
+  <!--
+    SCATTERED MEMORY WALL (not a grid).
+    Six distinct frame shapes. Replace each placeholder's
+    background-image with a real photo, or swap for <img>.
+  -->
+  <div class="memory-wall">
+
+    <figure class="mem-item mem-heart reveal-scroll">
+      <div class="photo-inner placeholder heart-clip" data-slot="memory-1"><img src="images/queen-7.jpeg" ></div>
+      <figcaption>A little sparkle</figcaption>
+    </figure>
+
+    <figure class="mem-item mem-filmstrip reveal-scroll">
+      <div class="filmstrip-holes top" aria-hidden="true"></div>
+      <div class="photo-inner placeholder" data-slot="memory-2"><img src="images/pout-queen.jpeg" ></div>
+      <div class="filmstrip-holes bottom" aria-hidden="true"></div>
+      <figcaption>Butterfly days</figcaption>
+    </figure>
+
+    <figure class="mem-item mem-round reveal-scroll">
+      <div class="photo-inner placeholder round-clip" data-slot="memory-3"><img src="images/jhumka-queen.jpeg" ></div>
+      <figcaption>Golu Molu energy</figcaption>
+    </figure>
+
+    <figure class="mem-item mem-polaroid reveal-scroll">
+      <div class="photo-inner placeholder" data-slot="memory-4"><img src="images/newkurti-queen.jpeg" ></div>
+      <figcaption class="handwritten">Pretty without trying</figcaption>
+    </figure>
+
+    <figure class="mem-item mem-torn reveal-scroll">
+      <div class="photo-inner placeholder torn-clip" data-slot="memory-5"><img src="images/queen-8.png" ></div>
+      <figcaption>Malkin Ji's world</figcaption>
+    </figure>
+
+    <figure class="mem-item mem-royal reveal-scroll">
+      <div class="photo-inner placeholder" data-slot="memory-6"><img src="images/queen-9.png" ></div>
+      <figcaption>Forever our Boss</figcaption>
+    </figure>
+
+  </div>
+</section>
+
+<!-- ============================================================
+     FINAL PAGE — A WISH FOR HER
+============================================================ -->
+<section id="page-8" class="page final-page">
+  <div class="stars-field" aria-hidden="true"></div>
+  <div class="balloon-cluster left small" aria-hidden="true">
+    <div class="balloon b1"></div><div class="balloon b2"></div>
+  </div>
+  <div class="balloon-cluster right small" aria-hidden="true">
+    <div class="balloon b3"></div>
+  </div>
+
+  <!--
+    PHOTO SLOT: FINAL "BIRTHDAY QUEEN" REVEAL PORTRAIT
+    Replace placeholder background-image with her best final photo.
+  -->
+  <div class="final-oval-frame reveal">
+    <div class="photo-inner placeholder" data-slot="final-portrait"><img src="images/queen-10.jpeg" ></div>
+  </div>
+
+  <p class="final-main reveal">May your 17th year be Soft, Powerful, Free,<br>and full of everything you dream of.</p>
+  <p class="final-sub reveal">Happy Birthday, Gungun Ji.</p>
+
+  <button class="royal-button reveal" id="replayBtn">Replay the Celebration</button>
+
+  <footer class="site-footer reveal">Made with love, wishes, and a little birthday magic.</footer>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
